@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://YOUR-GITHUB-USERNAME.github.io/daxi-Sole-Leveling/sitemap.xml
+
+Sitemap: https://daxi-solo-leveling.github.io/daxi-Sole-Leveling/sitemap.xml
