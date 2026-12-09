@@ -1,13 +1,13 @@
-# 大溪天龍 GitHub Pages Hub
+# 獨自升級 GitHub Pages Hub
 
 這是一個可部署到 GitHub Pages 的繁體中文響應式網站。
 
 ## 內容
 - 品牌首頁與教學理念
-- 高中數學、英文、自然科課程介紹
-- 一對一課程介紹
+- 數學、英文、自然科課程介紹
+- 客製化課程介紹
 - 教學特色
-- 大溪天龍既有網站入口
+- 獨自升級網站入口
 - 電話、LINE、地址聯絡資訊
 - SEO 基礎：title、description、canonical、Open Graph、JSON-LD、robots.txt、sitemap.xml
 
